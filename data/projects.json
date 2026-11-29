@@ -1,28 +1,88 @@
 {
-  "generatedAt": "2026-11-28T03:18:31Z",
+  "generatedAt": "2026-11-29T02:03:42Z",
   "source": "api.scratch.mit.edu",
   "username": "weather_sunny",
   "totals": {
-    "count": 42,
-    "views": 14336,
-    "loves": 1155,
-    "favorites": 1070,
+    "count": 46,
+    "views": 14941,
+    "loves": 1230,
+    "favorites": 1139,
     "remixes": 0
   },
   "projects": [
     {
+      "id": 1445567668,
+      "title": "３３ブロック",
+      "description": "",
+      "instructions": "これを超えられるかなあぁ？",
+      "url": "https://scratch.mit.edu/projects/1445567668/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1445567668_282x218.png?v=1795908122",
+      "created": "2026-11-28T23:20:17.000Z",
+      "modified": "2026-11-28T23:22:02.000Z",
+      "shared": "2026-11-28T23:20:37.000Z",
+      "views": 2,
+      "loves": 0,
+      "favorites": 0,
+      "remixes": 0
+    },
+    {
+      "id": 1445565812,
+      "title": "45ブロック",
+      "description": "",
+      "instructions": "４５ぶろっくだあああああああああああああああ\nマウスを上にすると前に進み\nマウスを下にすると後ろに進みます\nこれは移動としか言いようがないですね！",
+      "url": "https://scratch.mit.edu/projects/1445565812/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1445565812_282x218.png?v=1795907550",
+      "created": "2026-11-28T23:05:00.000Z",
+      "modified": "2026-11-28T23:12:30.000Z",
+      "shared": "2026-11-28T23:11:46.000Z",
+      "views": 3,
+      "loves": 1,
+      "favorites": 1,
+      "remixes": 0
+    },
+    {
+      "id": 1445562811,
+      "title": "これはマイクラと言えるのか　５０",
+      "description": "",
+      "instructions": "",
+      "url": "https://scratch.mit.edu/projects/1445562811/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1445562811_282x218.png?v=1795905718",
+      "created": "2026-11-28T22:41:30.000Z",
+      "modified": "2026-11-28T22:41:58.000Z",
+      "shared": "2026-11-28T22:41:58.000Z",
+      "views": 4,
+      "loves": 1,
+      "favorites": 0,
+      "remixes": 0
+    },
+    {
+      "id": 1445404224,
+      "title": "20周年記念　魔理沙は大変なものを盗んでいきました",
+      "description": "",
+      "instructions": "",
+      "url": "https://scratch.mit.edu/projects/1445404224/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1445404224_282x218.png?v=1795860119",
+      "created": "2026-11-28T10:01:25.000Z",
+      "modified": "2026-11-28T10:01:59.000Z",
+      "shared": "2026-11-28T10:01:57.000Z",
+      "views": 13,
+      "loves": 0,
+      "favorites": 1,
+      "remixes": 0
+    },
+    {
       "id": 1445096103,
-      "title": "みねｃらｆｔ　25blocks",
+      "title": "みねｃらｆｔ　３２blocks",
       "description": "",
       "instructions": "",
       "url": "https://scratch.mit.edu/projects/1445096103/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1445096103_282x218.png?v=1795772566",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1445096103_282x218.png?v=1795779556",
       "created": "2026-11-27T09:41:56.000Z",
-      "modified": "2026-11-27T09:42:46.000Z",
+      "modified": "2026-11-27T11:39:16.000Z",
       "shared": "2026-11-27T09:42:45.000Z",
-      "views": 2,
-      "loves": 1,
-      "favorites": 1,
+      "views": 44,
+      "loves": 4,
+      "favorites": 4,
       "remixes": 0
     },
     {
@@ -35,9 +95,9 @@
       "created": "2026-09-27T11:32:04.000Z",
       "modified": "2026-11-25T22:10:01.000Z",
       "shared": "2026-11-25T22:10:01.000Z",
-      "views": 1126,
-      "loves": 132,
-      "favorites": 122,
+      "views": 1160,
+      "loves": 134,
+      "favorites": 123,
       "remixes": 0
     },
     {
@@ -50,9 +110,9 @@
       "created": "2026-11-25T11:21:20.000Z",
       "modified": "2026-11-25T11:57:05.000Z",
       "shared": "2026-11-25T11:57:04.000Z",
-      "views": 21,
-      "loves": 2,
-      "favorites": 1,
+      "views": 25,
+      "loves": 4,
+      "favorites": 3,
       "remixes": 0
     },
     {
@@ -65,24 +125,24 @@
       "created": "2026-11-23T11:42:02.000Z",
       "modified": "2026-11-26T08:45:23.000Z",
       "shared": "2026-11-23T11:43:02.000Z",
-      "views": 53,
-      "loves": 7,
+      "views": 68,
+      "loves": 8,
       "favorites": 4,
       "remixes": 0
     },
     {
       "id": 1443324871,
       "title": "今日からお前は（Scratch版）",
-      "description": "今日の　豆知識　AIって思った？もともとのゲームがAIなんですよ\n\n\n多分クラウド変数動いてないからコメントしてみてね\n作者の励みになるので、ハートと星、フォローをお願いします！！！\n作成期間：\nテーマ決め（Tiktok視聴）：1時間\n素材探し：30分\nリポジトリ探し：1時間\nTiktokYoutube視聴：3時間\nプログラム諸々：２時間ぐらい？\ncaen.gamesの「今日からお前は」を、Scratchで遊べるように作りました。\n画面はScratchに合わせて横長にしています。\n\n▼元のゲーム\n今日からお前は（CAEN Games／大森翔吾さん）\nhttps://caen.games/kyokara-omaeha\n\n▼文字の画のデータ\nKanjiVG（https://kanjivg.tagaini.net/）\nCopyright © 2009-2023 Ulrich Apel\nCreat…",
+      "description": "今日の　豆知識　AIって思った？もともとのゲームがAIなんですよ\n\n多分クラウド変数動いてないからコメントしてみてね\n作者の励みになるので、ハートと星、フォローをお願いします！！！\n作成期間：\nテーマ決め（Tiktok視聴）：1時間\n素材探し：30分\nリポジトリ探し：1時間\nTiktokYoutube視聴：3時間\nプログラム諸々：２時間ぐらい？\ncaen.gamesの「今日からお前は」を、Scratchで遊べるように作りました。\n画面はScratchに合わせて横長にしています。\n\n▼元のゲーム\n今日からお前は（CAEN Games／大森翔吾さん）\nhttps://caen.games/kyokara-omaeha\n\n▼文字の画のデータ\nKanjiVG（https://kanjivg.tagaini.net/）\nCopyright © 2009-2023 Ulrich Apel\nCreati…",
       "instructions": "契約書の「氏名」の欄に、マウスでなぞって名前を書いてください。\nゆっくり書くと太い線、速く書くと細い線になります。\n\n「契約する」を押すと、千切屋が余った線をはがして、残った線で新しい名前に組み直します。\n名前は辞書で決まるんじゃなくて、書いた線の向き・長さ・曲がり方で決まります。一筆書きでも角で切られます。\n\n▼操作\n・書く：マウスでなぞる\n・戻す／やり直す：左下の矢印ボタン（Zキー／Yキーでもできます）\n・書きなおす：全部消します\n・演出の早送り：画面を長押し\n・右上のボタン：番付、日本語⇔英語、音のオンオフ\n・最初のイントロは「SKIP >>」かスペース／Enterで飛ばせます\n\n▼結果をシェア\n結果カードの「結果をシェア」を押すと、コピーできる文が出ます。\n\n▼リミックスで自分の契約を残す\n1.「中を見る」で遊んで、「結果をシェア」を開く\n2. そのままリミックスして保存する\n3.…",
       "url": "https://scratch.mit.edu/projects/1443324871/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1443324871_282x218.png?v=1795682700",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1443324871_282x218.png?v=1795853275",
       "created": "2026-11-23T07:54:36.000Z",
-      "modified": "2026-11-26T08:45:00.000Z",
+      "modified": "2026-11-28T08:07:55.000Z",
       "shared": "2026-11-23T08:51:15.000Z",
-      "views": 265,
-      "loves": 65,
-      "favorites": 63,
+      "views": 390,
+      "loves": 91,
+      "favorites": 89,
       "remixes": 0
     },
     {
@@ -95,9 +155,9 @@
       "created": "2026-11-19T06:21:30.000Z",
       "modified": "2026-11-19T21:47:15.000Z",
       "shared": "2026-11-19T07:02:16.000Z",
-      "views": 103,
-      "loves": 17,
-      "favorites": 19,
+      "views": 122,
+      "loves": 24,
+      "favorites": 26,
       "remixes": 0
     },
     {
@@ -110,24 +170,24 @@
       "created": "2026-11-17T13:05:18.000Z",
       "modified": "2026-11-22T23:32:02.000Z",
       "shared": "2026-11-17T13:12:21.000Z",
-      "views": 47,
-      "loves": 7,
-      "favorites": 8,
+      "views": 50,
+      "loves": 9,
+      "favorites": 10,
       "remixes": 0
     },
     {
       "id": 1440288173,
       "title": "100％pen! Full color!チルノのパーフェクトさんすう教室",
-      "description": "",
+      "description": "チルノのパーフェクトさんすう教室\nByIOSYS",
       "instructions": "",
       "url": "https://scratch.mit.edu/projects/1440288173/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1440288173_282x218.png?v=1795397504",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1440288173_282x218.png?v=1795905300",
       "created": "2026-11-14T22:29:30.000Z",
-      "modified": "2026-11-23T01:31:44.000Z",
+      "modified": "2026-11-28T22:35:00.000Z",
       "shared": "2026-11-14T22:34:48.000Z",
-      "views": 104,
-      "loves": 14,
-      "favorites": 16,
+      "views": 123,
+      "loves": 20,
+      "favorites": 22,
       "remixes": 0
     },
     {
@@ -140,9 +200,9 @@
       "created": "2026-11-13T22:13:46.000Z",
       "modified": "2026-11-14T00:23:58.000Z",
       "shared": "2026-11-13T23:08:24.000Z",
-      "views": 110,
-      "loves": 21,
-      "favorites": 19,
+      "views": 145,
+      "loves": 30,
+      "favorites": 25,
       "remixes": 0
     },
     {
@@ -155,7 +215,7 @@
       "created": "2026-11-13T00:42:02.000Z",
       "modified": "2026-11-14T01:58:34.000Z",
       "shared": "2026-11-13T00:43:20.000Z",
-      "views": 37,
+      "views": 42,
       "loves": 1,
       "favorites": 1,
       "remixes": 0
@@ -170,7 +230,7 @@
       "created": "2026-11-03T21:56:58.000Z",
       "modified": "2026-11-06T10:28:05.000Z",
       "shared": "2026-11-05T12:54:17.000Z",
-      "views": 99,
+      "views": 103,
       "loves": 8,
       "favorites": 7,
       "remixes": 0
@@ -185,7 +245,7 @@
       "created": "2026-10-29T08:46:57.000Z",
       "modified": "2026-10-29T08:49:31.000Z",
       "shared": "2026-10-29T08:49:31.000Z",
-      "views": 92,
+      "views": 97,
       "loves": 9,
       "favorites": 7,
       "remixes": 0
@@ -200,8 +260,8 @@
       "created": "2026-10-27T07:53:39.000Z",
       "modified": "2026-11-02T07:27:50.000Z",
       "shared": "2026-10-27T07:53:48.000Z",
-      "views": 47,
-      "loves": 1,
+      "views": 49,
+      "loves": 2,
       "favorites": 1,
       "remixes": 0
     },
@@ -215,7 +275,7 @@
       "created": "2026-10-25T04:31:43.000Z",
       "modified": "2026-10-25T08:13:28.000Z",
       "shared": "2026-10-25T04:33:58.000Z",
-      "views": 55,
+      "views": 57,
       "loves": 5,
       "favorites": 5,
       "remixes": 0
@@ -230,9 +290,9 @@
       "created": "2026-10-23T21:58:53.000Z",
       "modified": "2026-10-24T09:25:37.000Z",
       "shared": "2026-10-23T22:00:22.000Z",
-      "views": 607,
-      "loves": 31,
-      "favorites": 30,
+      "views": 670,
+      "loves": 33,
+      "favorites": 32,
       "remixes": 0
     },
     {
@@ -245,9 +305,9 @@
       "created": "2026-10-21T10:26:54.000Z",
       "modified": "2026-10-21T22:42:38.000Z",
       "shared": "2026-10-21T11:06:37.000Z",
-      "views": 115,
-      "loves": 8,
-      "favorites": 7,
+      "views": 117,
+      "loves": 9,
+      "favorites": 8,
       "remixes": 0
     },
     {
@@ -260,9 +320,9 @@
       "created": "2026-10-21T07:24:01.000Z",
       "modified": "2026-10-21T22:51:53.000Z",
       "shared": "2026-10-21T07:24:42.000Z",
-      "views": 170,
-      "loves": 21,
-      "favorites": 13,
+      "views": 171,
+      "loves": 22,
+      "favorites": 14,
       "remixes": 0
     },
     {
@@ -275,9 +335,9 @@
       "created": "2026-10-14T21:11:15.000Z",
       "modified": "2026-10-16T08:13:09.000Z",
       "shared": "2026-10-14T21:35:39.000Z",
-      "views": 81,
-      "loves": 7,
-      "favorites": 6,
+      "views": 82,
+      "loves": 8,
+      "favorites": 7,
       "remixes": 0
     },
     {
@@ -290,9 +350,9 @@
       "created": "2026-10-13T10:35:30.000Z",
       "modified": "2026-11-13T06:33:46.000Z",
       "shared": "2026-10-13T11:45:31.000Z",
-      "views": 162,
-      "loves": 20,
-      "favorites": 21,
+      "views": 164,
+      "loves": 21,
+      "favorites": 22,
       "remixes": 0
     },
     {
@@ -305,7 +365,7 @@
       "created": "2026-10-12T11:45:23.000Z",
       "modified": "2026-10-15T10:57:34.000Z",
       "shared": "2026-10-12T11:51:56.000Z",
-      "views": 947,
+      "views": 981,
       "loves": 84,
       "favorites": 79,
       "remixes": 0
@@ -320,7 +380,7 @@
       "created": "2026-10-12T04:47:43.000Z",
       "modified": "2026-10-12T04:48:45.000Z",
       "shared": "2026-10-12T04:48:45.000Z",
-      "views": 143,
+      "views": 145,
       "loves": 13,
       "favorites": 12,
       "remixes": 0
@@ -350,9 +410,9 @@
       "created": "2026-10-12T00:31:28.000Z",
       "modified": "2026-10-12T02:25:30.000Z",
       "shared": "2026-10-12T02:25:30.000Z",
-      "views": 458,
-      "loves": 37,
-      "favorites": 34,
+      "views": 469,
+      "loves": 38,
+      "favorites": 35,
       "remixes": 0
     },
     {
@@ -365,7 +425,7 @@
       "created": "2026-10-11T11:50:47.000Z",
       "modified": "2026-10-12T08:16:11.000Z",
       "shared": "2026-10-11T11:57:36.000Z",
-      "views": 115,
+      "views": 117,
       "loves": 11,
       "favorites": 9,
       "remixes": 0
@@ -373,16 +433,16 @@
     {
       "id": 1390197324,
       "title": "文字ブレード",
-      "description": "好きと星を押してくれると、制作者の励みになります！\nよかったら、最強の文字をコメントで教えてね！\n読み込みを早くしました\n2000回ありがとう\nおんらいんつくｔったああああああああああああああああああああああああああああああああああああああああああああああああああああああ\n自動マッチ方式です\n\nブラウザゲームの「文字ブレード」（tsukuruumさん）をScratchにしたものです。本家とは別物なので、オンライン対戦とランキングはありません。←オンライン対戦実装しました\n\n100%ペンで、コスチュームもスプライトの絵も使ってないです。\n文字の形は Noto Sans CJK JP と Noto Serif CJK JP（SIL Open Font License）から取り出して、24×24のデータにしてリストに入れてます。3503文字。\n当たり判定は文字の輪郭を36方向の半径にしたものなん…",
+      "description": "もう流行りすぎたかなぁ\n好きと星を押してくれると、制作者の励みになります！\nよかったら、最強の文字をコメントで教えてね！\n読み込みを早くしました\n2000回ありがとう\nおんらいんつくｔったああああああああああああああああああああああああああああああああああああああああああああああああああああああ\n自動マッチ方式です\n\nブラウザゲームの「文字ブレード」（tsukuruumさん）をScratchにしたものです。本家とは別物なので、オンライン対戦とランキングはありません。←オンライン対戦実装しました\n\n100%ペンで、コスチュームもスプライトの絵も使ってないです。\n文字の形は Noto Sans CJK JP と Noto Serif CJK JP（SIL Open Font License）から取り出して、24×24のデータにしてリストに入れてます。3503文字。\n当たり判定は文字の輪郭を36…",
       "instructions": "旗を押して、左の箱をクリックすると文字を聞かれるので一文字入れてください。かなでも英数字でも常用漢字でも㍿とか①みたいな記号でも大丈夫です。入ってない文字だとランダムになります。\n書体はゴシックと明朝体、右がCOMの文字で、強さは弱・普・強。\n\nモードは3つ。\nVS COM　COMと1戦\nVS 2P　1台で2人。1Pが発射したら2Pが引っ張る番\n連勝チャレンジ　同じ文字でCOMに何連勝できるか。負けたら終わり\n\n発射は画面を引っ張って離すだけで、引っ張った分だけ強く飛びます。キーボードは ←→ で向き、↑↓ で強さ、スペースかEnterで発射です。下の「左回転」を押すと右回転に変わります。\n\n文字の形でコマの性能が決まります。面積が多い字は重くて遅いけど飛ばされにくい、丸い字はバランスがよくて長く回る、尖った字は速く回ってるときに先が当たるとクリティカルで相手がぐらつく、って感じです。\n回…",
       "url": "https://scratch.mit.edu/projects/1390197324/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1390197324_282x218.png?v=1795397434",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1390197324_282x218.png?v=1795855586",
       "created": "2026-10-10T10:40:04.000Z",
-      "modified": "2026-11-23T01:30:34.000Z",
+      "modified": "2026-11-28T08:46:26.000Z",
       "shared": "2026-10-10T10:44:06.000Z",
-      "views": 3510,
-      "loves": 173,
-      "favorites": 164,
+      "views": 3578,
+      "loves": 177,
+      "favorites": 168,
       "remixes": 0
     },
     {
@@ -395,7 +455,7 @@
       "created": "2026-10-10T02:50:54.000Z",
       "modified": "2026-10-10T03:29:40.000Z",
       "shared": "2026-10-10T03:29:40.000Z",
-      "views": 198,
+      "views": 204,
       "loves": 12,
       "favorites": 12,
       "remixes": 0
@@ -410,9 +470,9 @@
       "created": "2026-10-06T11:44:34.000Z",
       "modified": "2026-11-11T11:27:14.000Z",
       "shared": "2026-10-06T11:49:46.000Z",
-      "views": 853,
-      "loves": 76,
-      "favorites": 74,
+      "views": 862,
+      "loves": 77,
+      "favorites": 75,
       "remixes": 0
     },
     {
@@ -425,7 +485,7 @@
       "created": "2026-10-03T22:26:58.000Z",
       "modified": "2026-10-03T22:49:59.000Z",
       "shared": "2026-10-03T22:49:41.000Z",
-      "views": 173,
+      "views": 178,
       "loves": 25,
       "favorites": 22,
       "remixes": 0
@@ -440,9 +500,9 @@
       "created": "2026-10-03T10:13:40.000Z",
       "modified": "2026-10-10T05:25:32.000Z",
       "shared": "2026-10-03T10:16:52.000Z",
-      "views": 108,
-      "loves": 9,
-      "favorites": 9,
+      "views": 113,
+      "loves": 10,
+      "favorites": 10,
       "remixes": 0
     },
     {
@@ -455,7 +515,7 @@
       "created": "2026-10-03T06:27:07.000Z",
       "modified": "2026-10-03T07:36:17.000Z",
       "shared": "2026-10-03T06:29:18.000Z",
-      "views": 229,
+      "views": 232,
       "loves": 16,
       "favorites": 15,
       "remixes": 0
@@ -470,7 +530,7 @@
       "created": "2026-10-01T22:48:35.000Z",
       "modified": "2026-10-02T03:54:45.000Z",
       "shared": "2026-10-01T23:11:38.000Z",
-      "views": 379,
+      "views": 384,
       "loves": 16,
       "favorites": 15,
       "remixes": 0
@@ -485,7 +545,7 @@
       "created": "2026-09-30T22:26:23.000Z",
       "modified": "2026-11-26T11:04:06.000Z",
       "shared": "2026-09-30T22:27:15.000Z",
-      "views": 132,
+      "views": 137,
       "loves": 8,
       "favorites": 8,
       "remixes": 0
@@ -500,7 +560,7 @@
       "created": "2026-09-26T07:04:22.000Z",
       "modified": "2026-09-26T10:41:54.000Z",
       "shared": "2026-09-26T09:43:43.000Z",
-      "views": 194,
+      "views": 199,
       "loves": 12,
       "favorites": 12,
       "remixes": 0
@@ -515,7 +575,7 @@
       "created": "2026-09-24T09:38:16.000Z",
       "modified": "2026-09-25T11:34:16.000Z",
       "shared": "2026-09-24T10:27:01.000Z",
-      "views": 166,
+      "views": 168,
       "loves": 22,
       "favorites": 18,
       "remixes": 0
@@ -530,7 +590,7 @@
       "created": "2026-09-21T05:36:36.000Z",
       "modified": "2026-09-21T22:58:36.000Z",
       "shared": "2026-09-21T05:36:38.000Z",
-      "views": 176,
+      "views": 177,
       "loves": 23,
       "favorites": 22,
       "remixes": 0
@@ -560,7 +620,7 @@
       "created": "2026-09-14T11:52:31.000Z",
       "modified": "2026-10-13T10:08:45.000Z",
       "shared": "2026-09-15T11:11:19.000Z",
-      "views": 693,
+      "views": 702,
       "loves": 62,
       "favorites": 59,
       "remixes": 0
@@ -575,7 +635,7 @@
       "created": "2026-09-12T11:57:30.000Z",
       "modified": "2026-11-06T23:11:27.000Z",
       "shared": "2026-09-12T11:58:32.000Z",
-      "views": 167,
+      "views": 171,
       "loves": 22,
       "favorites": 15,
       "remixes": 0
@@ -590,9 +650,9 @@
       "created": "2026-08-30T10:44:31.000Z",
       "modified": "2026-10-10T05:25:26.000Z",
       "shared": "2026-08-30T10:44:33.000Z",
-      "views": 143,
-      "loves": 18,
-      "favorites": 19,
+      "views": 155,
+      "loves": 19,
+      "favorites": 20,
       "remixes": 0
     },
     {
@@ -605,7 +665,7 @@
       "created": "2026-08-28T07:55:13.000Z",
       "modified": "2026-10-10T05:25:28.000Z",
       "shared": "2026-08-28T07:55:37.000Z",
-      "views": 150,
+      "views": 151,
       "loves": 10,
       "favorites": 8,
       "remixes": 0
@@ -620,7 +680,7 @@
       "created": "2026-08-25T11:56:46.000Z",
       "modified": "2026-10-10T05:25:22.000Z",
       "shared": "2026-08-25T11:58:52.000Z",
-      "views": 545,
+      "views": 551,
       "loves": 40,
       "favorites": 37,
       "remixes": 0
@@ -635,7 +695,7 @@
       "created": "2026-08-17T11:58:46.000Z",
       "modified": "2026-10-10T05:25:34.000Z",
       "shared": "2026-08-20T22:40:06.000Z",
-      "views": 1072,
+      "views": 1077,
       "loves": 65,
       "favorites": 57,
       "remixes": 0
