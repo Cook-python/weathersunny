@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T09:55:33Z",
+  "generatedAt": "2026-12-02T16:47:19Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
-    "bio": "中学一年\n#技術界隈\nなんで2時間ぐらいで作ったやつがこんな流行ってんだよ\nなんかフォロワー100人超えてて草\nありがと\n\n「学校のパソコンで快適」をコンセプトにしています。\n多分中学一年生で男\n好きなもの　芥川龍之介\n嫌いなもの　LANCE BAND\n好きなアニメ　ヤニねこ\n好きなサイト　https://weather-sunny.netlify.app/\nサブ垢 @weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:40 閲覧:1.4w 好き:1.2k 星:1.1k\n状態:オフライン\n天気:東京 晴れ\n注意:雷注意報・強風注意報\n最高:17℃ 降水:0%\n地震:08:52 五島列島近海 震度1 M2.1\n新しくフォローされました\n月齢:21.3 下弦\n本日の有感地震:3回\n更新:12/01 15:13\npythonによって自動更新されています",
+    "bio": "中学一年生です\n#技術界隈\nなんで2時間ぐらいで作ったやつがこんな流行ってんだよ\nなんかフォロワー100人超えてて草\n「学校のパソコンで快適」をコンセプトにしています。\n多分中学一年生で男\n好きなもの　芥川龍之介\n嫌いなもの　LANCE BAND\n好きなアニメ　ヤニねこ\n好きなサイト　https://weather-sunny.netlify.app/\nサブ垢 @weather_cloudy",
+    "status": "最近めっちゃ浮上してまぁす\n作品:42 閲覧:1.5w 好き:1.3k 星:1.2k\n状態:オフライン\n天気:東京 くもり\n注意:雷注意報・強風注意報\n気温:16.5℃ 降水:10%\n地震:03:06 青森県東方沖 震度1 M3.5\n新しくフォローされました\n本日の有感地震:1回\n更新:12/02 11:45\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
@@ -14,9 +14,9 @@
   },
   "totals": {
     "count": 42,
-    "views": 14473,
-    "loves": 1221,
-    "favorites": 1133,
+    "views": 14923,
+    "loves": 1273,
+    "favorites": 1188,
     "remixes": 0
   }
 }
