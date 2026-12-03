@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-02T16:47:19Z",
+  "generatedAt": "2026-12-03T20:59:28Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
     "bio": "中学一年生です\n#技術界隈\nなんで2時間ぐらいで作ったやつがこんな流行ってんだよ\nなんかフォロワー100人超えてて草\n「学校のパソコンで快適」をコンセプトにしています。\n多分中学一年生で男\n好きなもの　芥川龍之介\n嫌いなもの　LANCE BAND\n好きなアニメ　ヤニねこ\n好きなサイト　https://weather-sunny.netlify.app/\nサブ垢 @weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:42 閲覧:1.5w 好き:1.3k 星:1.2k\n状態:オフライン\n天気:東京 くもり\n注意:雷注意報・強風注意報\n気温:16.5℃ 降水:10%\n地震:03:06 青森県東方沖 震度1 M3.5\n新しくフォローされました\n本日の有感地震:1回\n更新:12/02 11:45\npythonによって自動更新されています",
+    "status": "最近めっちゃ浮上してまぁす\n作品:42 閲覧:1.5w 好き:1.3k 星:1.2k\n状態:オフライン\n天気:東京 くもり時々晴れ\n注意:雷注意報・強風注意報\n気温:13.0℃ 降水:0%\n地震:04:57 岩手県沖 震度2 M3.9\n新しくフォローされました\n日出:06:34 日入:16:28\n更新:12/03 10:07\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
     "url": "https://scratch.mit.edu/users/weather_sunny/"
   },
   "totals": {
-    "count": 42,
-    "views": 14923,
-    "loves": 1273,
-    "favorites": 1188,
+    "count": 21,
+    "views": 12159,
+    "loves": 1017,
+    "favorites": 967,
     "remixes": 0
   }
 }
