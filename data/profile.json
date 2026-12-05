@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T10:39:02Z",
+  "generatedAt": "2026-12-05T02:54:13Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
-    "bio": "ちょっと落ちてしまって私立中学一年生です\n#技術界隈\n\n「学校のパソコンで快適」をコンセプトにしています。\n多分中学一年生で男\n好きなもの　芥川龍之介\n嫌いなもの　LANCE BAND\n好きなアニメ　ヤニねこ\n好きなサイト　https://weather-sunny.netlify.app/\nサブ垢 @weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:21 閲覧:1.2w 好き:1.0k 星:989\n状態:オフライン\n天気:東京 晴れ\n注意:雷注意報・強風注意報\n最高:17℃ 降水:0%\n地震:04:51 東京都多摩東部 震度1 M3.9\n新しくフォローされました\n日出:06:35 日入:16:28\n更新:12/04 10:58\npythonによって自動更新されています",
+    "bio": "中学一年生です\n#技術界隈\n\n「学校のパソコンで快適」をコンセプトにしています。\n多分中学一年生で男\n好きなもの　芥川龍之介\n嫌いなもの　LANCE BAND\n好きなアニメ　ヤニねこ\n好きな曲　なんもねえ、멜트 아이스크림 / 하츠네 미쿠・카사네 테토\n\n好きなサイト　https://weather-sunny.netlify.app/\nサブ垢 @weather_cloudy",
+    "status": "最近めっちゃ浮上してまぁす\n作品:21 閲覧:1.2w 好き:1.0k 星:989\n状態:オフライン\n天気:東京 晴れ夜くもり\n注意:雷注意報・強風注意報\n気温:6.1℃ 降水:0%\n地震:01:25 茨城県北部 震度2 M3.7\nフォロワー:269\n直近のフォロワー:@rizero-remurinn\n更新:12/05 06:39\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
@@ -14,9 +14,9 @@
   },
   "totals": {
     "count": 21,
-    "views": 12408,
-    "loves": 1048,
-    "favorites": 999,
+    "views": 12540,
+    "loves": 1060,
+    "favorites": 1010,
     "remixes": 0
   }
 }
