@@ -1,15 +1,45 @@
 {
-  "generatedAt": "2026-12-05T02:54:13Z",
+  "generatedAt": "2026-12-06T02:20:14Z",
   "source": "api.scratch.mit.edu",
   "username": "weather_sunny",
   "totals": {
-    "count": 21,
-    "views": 12540,
-    "loves": 1060,
-    "favorites": 1010,
+    "count": 20,
+    "views": 12529,
+    "loves": 1074,
+    "favorites": 1019,
     "remixes": 0
   },
   "projects": [
+    {
+      "id": 1440032196,
+      "title": "Bad Apple",
+      "description": "重いって？TurboWarpに行きましょう",
+      "instructions": "東方ウィーク第一弾\n（第二弾まであります）\nBad apple　高画質版：再生メーター付き！",
+      "url": "https://scratch.mit.edu/projects/1440032196/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1440032196_282x218.png?v=1796460559",
+      "created": "2026-11-13T22:13:46.000Z",
+      "modified": "2026-12-05T08:49:19.000Z",
+      "shared": "2026-12-05T08:49:19.000Z",
+      "views": 163,
+      "loves": 34,
+      "favorites": 29,
+      "remixes": 0
+    },
+    {
+      "id": 1444273490,
+      "title": "Scratch 3 Emulator 多言語版",
+      "description": "English is below.\n原作：@redspacecat さんの「Scratch 3 Emulator」\nhttps://scratch.mit.edu/users/redspacecat/\n\n原作をもとに、次のことをしました。\n・76言語に対応させました（ブロック、カテゴリ、メニューなど）\n・アラビア語、ペルシャ語、ヘブライ語、中央クルド語では、画面全体が左右反転します\n・TurboWarp専用の16:9（960×540）画面にしました\n・音声合成、翻訳、ビデオモーションセンサーを追加しました\n\nブロックの訳は、Scratch公式の翻訳（scratch-l10n）を使っています。公式の訳がない言語やメッセージは英語のままです。\n\n文字はすべてペンで描いています。ペン文字は次のフォントをもとに作りました。\n・Fusion Pixel Font（日本語、中国語、韓国語）\n・Deja…",
+      "instructions": "English is below.\n\n※TurboWarp専用です。下のリンクから開いてください。\nhttps://turbowarp.org/1444273490?size=960x540\n\n緑の旗を押すとエディターが出ます。\n\n■基本\n・左の丸を押すと、そのカテゴリのブロックに飛びます\n・ブロックをパレットから右の広い所に引っぱって組み立てます\n・Runで実行、もう一度押すとエディターに戻ります\n・画面の右端にマウスを持っていくと、スプライト欄が出ます\n・右下の「=」で表示位置を元に戻せます\n\n■メニュー\n・New … 新しいプロジェクト\n・Save … セーブコードを出します（コピーして保存してください）\n・Load … セーブコードを貼りつけて読み込みます\n・Settings … 設定\n・Demos … 見本の作品を読み込めます\n・EN（言語ボタン）… 76言語から選べます\n\n■拡…",
+      "url": "https://scratch.mit.edu/projects/1444273490/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1444273490_282x218.png?v=1796460529",
+      "created": "2026-11-25T11:21:20.000Z",
+      "modified": "2026-12-05T08:48:49.000Z",
+      "shared": "2026-12-05T08:48:49.000Z",
+      "views": 30,
+      "loves": 4,
+      "favorites": 3,
+      "remixes": 0
+    },
     {
       "id": 1445941322,
       "title": "ボクセル地形歩く67ブロック",
@@ -20,7 +50,7 @@
       "created": "2026-11-30T09:50:40.000Z",
       "modified": "2026-12-01T09:24:04.000Z",
       "shared": "2026-12-01T09:23:52.000Z",
-      "views": 54,
+      "views": 57,
       "loves": 3,
       "favorites": 1,
       "remixes": 0
@@ -35,9 +65,9 @@
       "created": "2026-11-23T07:54:36.000Z",
       "modified": "2026-12-01T02:58:51.000Z",
       "shared": "2026-12-01T02:58:51.000Z",
-      "views": 958,
-      "loves": 200,
-      "favorites": 199,
+      "views": 994,
+      "loves": 209,
+      "favorites": 208,
       "remixes": 0
     },
     {
@@ -50,24 +80,9 @@
       "created": "2026-09-27T11:32:04.000Z",
       "modified": "2026-12-02T09:47:23.000Z",
       "shared": "2026-12-01T02:52:40.000Z",
-      "views": 1309,
+      "views": 1315,
       "loves": 148,
       "favorites": 136,
-      "remixes": 0
-    },
-    {
-      "id": 1444273490,
-      "title": "Scratch 3 Emulator 多言語版",
-      "description": "English is below.\n原作：@redspacecat さんの「Scratch 3 Emulator」\nhttps://scratch.mit.edu/users/redspacecat/\n\n原作をもとに、次のことをしました。\n・76言語に対応させました（ブロック、カテゴリ、メニューなど）\n・アラビア語、ペルシャ語、ヘブライ語、中央クルド語では、画面全体が左右反転します\n・TurboWarp専用の16:9（960×540）画面にしました\n・音声合成、翻訳、ビデオモーションセンサーを追加しました\n\nブロックの訳は、Scratch公式の翻訳（scratch-l10n）を使っています。公式の訳がない言語やメッセージは英語のままです。\n\n文字はすべてペンで描いています。ペン文字は次のフォントをもとに作りました。\n・Fusion Pixel Font（日本語、中国語、韓国語）\n・Deja…",
-      "instructions": "English is below.\n\n※TurboWarp専用です。下のリンクから開いてください。\nhttps://turbowarp.org/1444273490?size=960x540\n\n緑の旗を押すとエディターが出ます。\n\n■基本\n・左の丸を押すと、そのカテゴリのブロックに飛びます\n・ブロックをパレットから右の広い所に引っぱって組み立てます\n・Runで実行、もう一度押すとエディターに戻ります\n・画面の右端にマウスを持っていくと、スプライト欄が出ます\n・右下の「=」で表示位置を元に戻せます\n\n■メニュー\n・New … 新しいプロジェクト\n・Save … セーブコードを出します（コピーして保存してください）\n・Load … セーブコードを貼りつけて読み込みます\n・Settings … 設定\n・Demos … 見本の作品を読み込めます\n・EN（言語ボタン）… 76言語から選べます\n\n■拡…",
-      "url": "https://scratch.mit.edu/projects/1444273490/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1444273490_282x218.png?v=1795607825",
-      "created": "2026-11-25T11:21:20.000Z",
-      "modified": "2026-11-25T11:57:05.000Z",
-      "shared": "2026-11-25T11:57:04.000Z",
-      "views": 30,
-      "loves": 4,
-      "favorites": 3,
       "remixes": 0
     },
     {
@@ -80,7 +95,7 @@
       "created": "2026-11-19T06:21:30.000Z",
       "modified": "2026-11-19T21:47:15.000Z",
       "shared": "2026-11-19T07:02:16.000Z",
-      "views": 146,
+      "views": 150,
       "loves": 26,
       "favorites": 28,
       "remixes": 0
@@ -95,7 +110,7 @@
       "created": "2026-11-14T22:29:30.000Z",
       "modified": "2026-11-28T22:35:00.000Z",
       "shared": "2026-11-14T22:34:48.000Z",
-      "views": 151,
+      "views": 153,
       "loves": 23,
       "favorites": 25,
       "remixes": 0
@@ -110,7 +125,7 @@
       "created": "2026-10-25T04:31:43.000Z",
       "modified": "2026-10-25T08:13:28.000Z",
       "shared": "2026-10-25T04:33:58.000Z",
-      "views": 60,
+      "views": 61,
       "loves": 8,
       "favorites": 8,
       "remixes": 0
@@ -125,9 +140,9 @@
       "created": "2026-10-23T21:58:53.000Z",
       "modified": "2026-12-02T11:24:04.000Z",
       "shared": "2026-10-23T22:00:22.000Z",
-      "views": 875,
-      "loves": 44,
-      "favorites": 44,
+      "views": 890,
+      "loves": 45,
+      "favorites": 45,
       "remixes": 0
     },
     {
@@ -140,7 +155,7 @@
       "created": "2026-10-21T10:26:54.000Z",
       "modified": "2026-10-21T22:42:38.000Z",
       "shared": "2026-10-21T11:06:37.000Z",
-      "views": 127,
+      "views": 128,
       "loves": 9,
       "favorites": 8,
       "remixes": 0
@@ -170,7 +185,7 @@
       "created": "2026-10-13T10:35:30.000Z",
       "modified": "2026-11-13T06:33:46.000Z",
       "shared": "2026-10-13T11:45:31.000Z",
-      "views": 180,
+      "views": 181,
       "loves": 23,
       "favorites": 24,
       "remixes": 0
@@ -185,7 +200,7 @@
       "created": "2026-10-12T11:45:23.000Z",
       "modified": "2026-10-15T10:57:34.000Z",
       "shared": "2026-10-12T11:51:56.000Z",
-      "views": 1121,
+      "views": 1131,
       "loves": 84,
       "favorites": 79,
       "remixes": 0
@@ -200,9 +215,9 @@
       "created": "2026-10-12T00:31:28.000Z",
       "modified": "2026-10-12T02:25:30.000Z",
       "shared": "2026-10-12T02:25:30.000Z",
-      "views": 492,
-      "loves": 39,
-      "favorites": 36,
+      "views": 496,
+      "loves": 40,
+      "favorites": 37,
       "remixes": 0
     },
     {
@@ -215,7 +230,7 @@
       "created": "2026-10-10T10:40:04.000Z",
       "modified": "2026-11-28T08:46:26.000Z",
       "shared": "2026-10-10T10:44:06.000Z",
-      "views": 3894,
+      "views": 3907,
       "loves": 192,
       "favorites": 183,
       "remixes": 0
@@ -230,9 +245,9 @@
       "created": "2026-10-10T02:50:54.000Z",
       "modified": "2026-10-10T03:29:40.000Z",
       "shared": "2026-10-10T03:29:40.000Z",
-      "views": 235,
-      "loves": 15,
-      "favorites": 16,
+      "views": 239,
+      "loves": 16,
+      "favorites": 17,
       "remixes": 0
     },
     {
@@ -245,7 +260,7 @@
       "created": "2026-10-06T11:44:34.000Z",
       "modified": "2026-11-11T11:27:14.000Z",
       "shared": "2026-10-06T11:49:46.000Z",
-      "views": 911,
+      "views": 917,
       "loves": 81,
       "favorites": 79,
       "remixes": 0
@@ -260,24 +275,9 @@
       "created": "2026-10-03T22:26:58.000Z",
       "modified": "2026-10-03T22:49:59.000Z",
       "shared": "2026-10-03T22:49:41.000Z",
-      "views": 191,
+      "views": 194,
       "loves": 25,
       "favorites": 22,
-      "remixes": 0
-    },
-    {
-      "id": 1387701420,
-      "title": "パソコン性能テスト v3",
-      "description": "バグあるかもです　テキトーに作ったので",
-      "instructions": "2026年5月最近大歓迎！\n流石にやばいバージョンにしました。\nTurbowarpは高いです↓\nhttps://turbowarp.org/1105939087\nテスト時間はあくまでもコンパイラを無効した状態です。\n太陽が爆発するまではあくまでも冗談であり、多分約2時間かかります。\n2026/5/5 最大レベルを追加しました。",
-      "url": "https://scratch.mit.edu/projects/1387701420/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1387701420_282x218.png?v=1791609932",
-      "created": "2026-10-03T10:13:40.000Z",
-      "modified": "2026-10-10T05:25:32.000Z",
-      "shared": "2026-10-03T10:16:52.000Z",
-      "views": 122,
-      "loves": 11,
-      "favorites": 11,
       "remixes": 0
     },
     {
@@ -290,24 +290,9 @@
       "created": "2026-10-03T06:27:07.000Z",
       "modified": "2026-10-03T07:36:17.000Z",
       "shared": "2026-10-03T06:29:18.000Z",
-      "views": 253,
+      "views": 255,
       "loves": 17,
       "favorites": 16,
-      "remixes": 0
-    },
-    {
-      "id": 1376349464,
-      "title": "100%pen Bad Apple",
-      "description": "出典\nhttps://www.google.com/goto?url=CAESYwHrOzAVryQ6NKSY732XoD4pS62PzG3i4yasSx3A749hRS7LyU71iHQ0zd-5qTYC7svAD4ldUFVGl59s-q7ZPxtQu7X2t0cOJYHmp1cRBWTf4H--cFnXqF4ayQsgCZI-yO2ioA",
-      "instructions": "Penです　詳細はテスター版まで\nintel n100以上ないとなぁ\nターボモード推奨",
-      "url": "https://scratch.mit.edu/projects/1376349464/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1376349464_282x218.png?v=1791609926",
-      "created": "2026-08-30T10:44:31.000Z",
-      "modified": "2026-10-10T05:25:26.000Z",
-      "shared": "2026-08-30T10:44:33.000Z",
-      "views": 164,
-      "loves": 21,
-      "favorites": 21,
       "remixes": 0
     },
     {
@@ -320,7 +305,7 @@
       "created": "2026-08-17T11:58:46.000Z",
       "modified": "2026-10-10T05:25:34.000Z",
       "shared": "2026-08-20T22:40:06.000Z",
-      "views": 1086,
+      "views": 1087,
       "loves": 65,
       "favorites": 57,
       "remixes": 0
