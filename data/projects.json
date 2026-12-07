@@ -1,15 +1,30 @@
 {
-  "generatedAt": "2026-12-06T02:20:14Z",
+  "generatedAt": "2026-12-07T02:32:10Z",
   "source": "api.scratch.mit.edu",
   "username": "weather_sunny",
   "totals": {
-    "count": 20,
-    "views": 12529,
-    "loves": 1074,
-    "favorites": 1019,
+    "count": 21,
+    "views": 12763,
+    "loves": 1093,
+    "favorites": 1038,
     "remixes": 0
   },
   "projects": [
+    {
+      "id": 1448406935,
+      "title": "Sunny OS",
+      "description": "",
+      "instructions": "開いてみりゃぁわかりますよ\nhttps://mirror.turbowarp.xyz/embed?project_url=https://raw.githubusercontent.com/Cook-python/UWA/main/SunnyOS.sb3\n\nhttps://turbowarp.org/embed?project_url=https://raw.githubusercontent.com/Cook-python/UWA/main/SunnyOS.sb3",
+      "url": "https://scratch.mit.edu/projects/1448406935/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1448406935_282x218.png?v=1796551092",
+      "created": "2026-12-06T09:57:35.000Z",
+      "modified": "2026-12-06T09:58:12.000Z",
+      "shared": "2026-12-06T09:57:42.000Z",
+      "views": 8,
+      "loves": 1,
+      "favorites": 1,
+      "remixes": 0
+    },
     {
       "id": 1440032196,
       "title": "Bad Apple",
@@ -20,9 +35,9 @@
       "created": "2026-11-13T22:13:46.000Z",
       "modified": "2026-12-05T08:49:19.000Z",
       "shared": "2026-12-05T08:49:19.000Z",
-      "views": 163,
-      "loves": 34,
-      "favorites": 29,
+      "views": 179,
+      "loves": 36,
+      "favorites": 31,
       "remixes": 0
     },
     {
@@ -35,7 +50,7 @@
       "created": "2026-11-25T11:21:20.000Z",
       "modified": "2026-12-05T08:48:49.000Z",
       "shared": "2026-12-05T08:48:49.000Z",
-      "views": 30,
+      "views": 31,
       "loves": 4,
       "favorites": 3,
       "remixes": 0
@@ -50,7 +65,7 @@
       "created": "2026-11-30T09:50:40.000Z",
       "modified": "2026-12-01T09:24:04.000Z",
       "shared": "2026-12-01T09:23:52.000Z",
-      "views": 57,
+      "views": 58,
       "loves": 3,
       "favorites": 1,
       "remixes": 0
@@ -65,24 +80,24 @@
       "created": "2026-11-23T07:54:36.000Z",
       "modified": "2026-12-01T02:58:51.000Z",
       "shared": "2026-12-01T02:58:51.000Z",
-      "views": 994,
-      "loves": 209,
-      "favorites": 208,
+      "views": 1075,
+      "loves": 218,
+      "favorites": 217,
       "remixes": 0
     },
     {
       "id": 1385461739,
       "title": "【New update】Minecraft 3D",
       "description": "If you like this project, please share, ♡, ★, and follow! It really motivates me as a creator.\nMinecraft is a creation of Mojang Studios. This is an unofficial fan project and is not affiliated with Mojang.\nI made all the textures, models, terrain generation, and UI myself. No official game assets were used.\nMinecraft は Mojang Studios の作品です。これは非公式のファン作品で、Mojang とは関係ありません。\nテクスチャ・モデル・地形生成・UIは全部自分で作り…",
-      "instructions": "アップデートしたので再共有です。\n下のサイトから開いてください。\nめんどくさいので操作説明は後で書きます\nJava版を参考にしました。\n\nhttps://turbowarp.org/embed?project_url=https://raw.githubusercontent.com/Cook-python/-/main/Minecraft_3Dkirei.sb3&fps=60&size=1920x1080&hqpen&autoplay#999999999001\nブロックされる方は\n\nhttps://mirror.turbowarp.xyz/embed?project_url=https://raw.githubusercontent.com/Cook-python/-/main/Minecraft_3Dkirei.sb3&fps=60&size=1920x1080&hqpen&autop…",
+      "instructions": "アップデートしたので再共有です。\n下のサイトから開いてください。\nめんどくさいので操作説明は後で書きます\nJava版を参考にしました。\n\nhttps://turbowarp.org/?fps=60&size=1920x1080&project_url=https://raw.githubusercontent.com/Cook-python/UWA/main/Minecraft3Ddaze.sb3\nブロックされる方は\n\nhttps://mirror.turbowarp.xyz/embed?project_url=https://raw.githubusercontent.com/Cook-python/UWA/main/Minecraft3Ddaze.sb3&fps=60&size=1920x1080&hqpen&autoplay#999999999001\n\n100%ペンで描いた3Dのマイ…",
       "url": "https://scratch.mit.edu/projects/1385461739/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1385461739_282x218.png?v=1796204843",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1385461739_282x218.png?v=1796550226",
       "created": "2026-09-27T11:32:04.000Z",
-      "modified": "2026-12-02T09:47:23.000Z",
+      "modified": "2026-12-06T09:43:46.000Z",
       "shared": "2026-12-01T02:52:40.000Z",
-      "views": 1315,
-      "loves": 148,
-      "favorites": 136,
+      "views": 1337,
+      "loves": 151,
+      "favorites": 138,
       "remixes": 0
     },
     {
@@ -95,9 +110,9 @@
       "created": "2026-11-19T06:21:30.000Z",
       "modified": "2026-11-19T21:47:15.000Z",
       "shared": "2026-11-19T07:02:16.000Z",
-      "views": 150,
+      "views": 154,
       "loves": 26,
-      "favorites": 28,
+      "favorites": 29,
       "remixes": 0
     },
     {
@@ -110,7 +125,7 @@
       "created": "2026-11-14T22:29:30.000Z",
       "modified": "2026-11-28T22:35:00.000Z",
       "shared": "2026-11-14T22:34:48.000Z",
-      "views": 153,
+      "views": 154,
       "loves": 23,
       "favorites": 25,
       "remixes": 0
@@ -125,7 +140,7 @@
       "created": "2026-10-25T04:31:43.000Z",
       "modified": "2026-10-25T08:13:28.000Z",
       "shared": "2026-10-25T04:33:58.000Z",
-      "views": 61,
+      "views": 62,
       "loves": 8,
       "favorites": 8,
       "remixes": 0
@@ -140,9 +155,9 @@
       "created": "2026-10-23T21:58:53.000Z",
       "modified": "2026-12-02T11:24:04.000Z",
       "shared": "2026-10-23T22:00:22.000Z",
-      "views": 890,
-      "loves": 45,
-      "favorites": 45,
+      "views": 912,
+      "loves": 46,
+      "favorites": 46,
       "remixes": 0
     },
     {
@@ -155,7 +170,7 @@
       "created": "2026-10-21T10:26:54.000Z",
       "modified": "2026-10-21T22:42:38.000Z",
       "shared": "2026-10-21T11:06:37.000Z",
-      "views": 128,
+      "views": 129,
       "loves": 9,
       "favorites": 8,
       "remixes": 0
@@ -170,7 +185,7 @@
       "created": "2026-10-21T07:24:01.000Z",
       "modified": "2026-10-21T22:51:53.000Z",
       "shared": "2026-10-21T07:24:42.000Z",
-      "views": 181,
+      "views": 183,
       "loves": 22,
       "favorites": 14,
       "remixes": 0
@@ -185,7 +200,7 @@
       "created": "2026-10-13T10:35:30.000Z",
       "modified": "2026-11-13T06:33:46.000Z",
       "shared": "2026-10-13T11:45:31.000Z",
-      "views": 181,
+      "views": 185,
       "loves": 23,
       "favorites": 24,
       "remixes": 0
@@ -200,9 +215,9 @@
       "created": "2026-10-12T11:45:23.000Z",
       "modified": "2026-10-15T10:57:34.000Z",
       "shared": "2026-10-12T11:51:56.000Z",
-      "views": 1131,
-      "loves": 84,
-      "favorites": 79,
+      "views": 1149,
+      "loves": 85,
+      "favorites": 80,
       "remixes": 0
     },
     {
@@ -215,7 +230,7 @@
       "created": "2026-10-12T00:31:28.000Z",
       "modified": "2026-10-12T02:25:30.000Z",
       "shared": "2026-10-12T02:25:30.000Z",
-      "views": 496,
+      "views": 506,
       "loves": 40,
       "favorites": 37,
       "remixes": 0
@@ -230,9 +245,9 @@
       "created": "2026-10-10T10:40:04.000Z",
       "modified": "2026-11-28T08:46:26.000Z",
       "shared": "2026-10-10T10:44:06.000Z",
-      "views": 3907,
-      "loves": 192,
-      "favorites": 183,
+      "views": 3927,
+      "loves": 194,
+      "favorites": 185,
       "remixes": 0
     },
     {
@@ -245,7 +260,7 @@
       "created": "2026-10-10T02:50:54.000Z",
       "modified": "2026-10-10T03:29:40.000Z",
       "shared": "2026-10-10T03:29:40.000Z",
-      "views": 239,
+      "views": 243,
       "loves": 16,
       "favorites": 17,
       "remixes": 0
@@ -260,7 +275,7 @@
       "created": "2026-10-06T11:44:34.000Z",
       "modified": "2026-11-11T11:27:14.000Z",
       "shared": "2026-10-06T11:49:46.000Z",
-      "views": 917,
+      "views": 929,
       "loves": 81,
       "favorites": 79,
       "remixes": 0
@@ -275,7 +290,7 @@
       "created": "2026-10-03T22:26:58.000Z",
       "modified": "2026-10-03T22:49:59.000Z",
       "shared": "2026-10-03T22:49:41.000Z",
-      "views": 194,
+      "views": 195,
       "loves": 25,
       "favorites": 22,
       "remixes": 0
@@ -290,7 +305,7 @@
       "created": "2026-10-03T06:27:07.000Z",
       "modified": "2026-10-03T07:36:17.000Z",
       "shared": "2026-10-03T06:29:18.000Z",
-      "views": 255,
+      "views": 257,
       "loves": 17,
       "favorites": 16,
       "remixes": 0
@@ -305,7 +320,7 @@
       "created": "2026-08-17T11:58:46.000Z",
       "modified": "2026-10-10T05:25:34.000Z",
       "shared": "2026-08-20T22:40:06.000Z",
-      "views": 1087,
+      "views": 1090,
       "loves": 65,
       "favorites": 57,
       "remixes": 0
