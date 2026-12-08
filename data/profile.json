@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T02:32:10Z",
+  "generatedAt": "2026-12-08T07:06:43Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
     "bio": "( ᐛ)パァ\n( ᐛ )パァ\n٩( ᐛ )وパァ\nᕕ( ᐛ )ᕗパァ\n\n好きなアニメ　ヤニねこ\n好きな曲　なんもねえ、멜트 아이스크림 / 하츠네 미쿠・카사네 테토\n\n好きなサイト　https://weather-sunny.netlify.app\n@weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:21 閲覧:1.3w 好き:1.1k 星:1.0k\n状態:オフライン\n天気:東京 くもり時々雨\n注意:雷注意報・強風注意報\n気温:11.5℃ 降水:50%\n地震:04:34 熊本県熊本地方 震度1 M2.4\n新しくフォローされました\n日出:06:38 日入:16:28\n更新:12/07 08:38\npythonによって自動更新されています",
+    "status": "最近めっちゃ浮上してまぁす\n作品:21 閲覧:1.3w 好き:1.1k 星:1.1k\n状態:オフライン\n天気:東京 晴れのちくもり夜遅く雨\n注意:雷注意報・強風注意報\n気温:19.6℃ 降水:10%\n地震:12:44 長野県北部 震度1 M2.1\n月齢:28.3 新月\n本日の有感地震:1回\n更新:12/08 14:11\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
@@ -14,9 +14,9 @@
   },
   "totals": {
     "count": 21,
-    "views": 12763,
-    "loves": 1093,
-    "favorites": 1038,
+    "views": 13002,
+    "loves": 1114,
+    "favorites": 1059,
     "remixes": 0
   }
 }
