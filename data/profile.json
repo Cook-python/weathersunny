@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T00:23:04Z",
+  "generatedAt": "2026-12-22T02:40:08Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
     "bio": "PBerになろうかと思ってる今日この頃\n緊急　私のパソコンを第三者がいじり、造りかけのプロジェクトの共有やスタジオを抜けてしまったりしています\n一応中学一年生です\n某コミュニケーションアプリのサーバーも抜けていました　LINEも\n好きなアニメ　ヤニねこ\n好きな曲　なんもねえ\n好きなサイト　https://weather-sunny.netlify.app\n@weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:24 閲覧:1.5w 好き:1.4k 星:1.3k\n状態:オフライン\n天気:東京 雪か雨昼前からくもりのち晴れ\n注意:雷注意報・強風注意報\n気温:2.4℃ 降水:60%\n1h雨量:0.3mm\n地震:02:51 宮城県北部 震度1 M2.9\nフォロワー:323\n更新:12/21 07:50\npythonによって自動更新されています",
+    "status": "最近めっちゃ浮上してまぁす\n作品:24 閲覧:1.5w 好き:1.4k 星:1.3k\n状態:オフライン\n天気:東京 晴れ\n注意:雷注意報・強風注意報\n気温:2.5℃ 降水:0%\n地震:03:56 鳥島近海 震度1 M5.7\n直近のフォロワー:@Youta4010\n日出:06:48 日入:16:32\n更新:12/22 08:46\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
@@ -14,9 +14,9 @@
   },
   "totals": {
     "count": 24,
-    "views": 14885,
-    "loves": 1366,
-    "favorites": 1297,
+    "views": 15075,
+    "loves": 1382,
+    "favorites": 1313,
     "remixes": 0
   }
 }
