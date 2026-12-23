@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:40:08Z",
+  "generatedAt": "2026-12-23T01:23:13Z",
   "source": "api.scratch.mit.edu",
   "username": "weather_sunny",
   "totals": {
     "count": 24,
-    "views": 15075,
-    "loves": 1382,
-    "favorites": 1313,
+    "views": 15239,
+    "loves": 1392,
+    "favorites": 1324,
     "remixes": 0
   },
   "projects": [
@@ -20,7 +20,7 @@
       "created": "2026-12-15T11:53:15.000Z",
       "modified": "2026-12-15T11:53:57.000Z",
       "shared": "2026-12-15T11:53:42.000Z",
-      "views": 45,
+      "views": 47,
       "loves": 0,
       "favorites": 0,
       "remixes": 0
@@ -35,7 +35,7 @@
       "created": "2026-12-14T12:41:32.000Z",
       "modified": "2026-12-17T11:46:09.000Z",
       "shared": "2026-12-14T12:47:34.000Z",
-      "views": 69,
+      "views": 71,
       "loves": 2,
       "favorites": 3,
       "remixes": 0
@@ -50,7 +50,7 @@
       "created": "2026-12-13T04:24:46.000Z",
       "modified": "2026-12-13T08:38:34.000Z",
       "shared": "2026-12-13T06:57:03.000Z",
-      "views": 131,
+      "views": 141,
       "loves": 18,
       "favorites": 16,
       "remixes": 0
@@ -65,7 +65,7 @@
       "created": "2026-12-08T07:51:12.000Z",
       "modified": "2026-12-11T09:57:29.000Z",
       "shared": "2026-12-08T07:53:16.000Z",
-      "views": 100,
+      "views": 102,
       "loves": 19,
       "favorites": 15,
       "remixes": 0
@@ -80,9 +80,9 @@
       "created": "2026-12-06T09:57:35.000Z",
       "modified": "2026-12-16T08:21:53.000Z",
       "shared": "2026-12-06T09:57:42.000Z",
-      "views": 139,
-      "loves": 15,
-      "favorites": 16,
+      "views": 147,
+      "loves": 16,
+      "favorites": 17,
       "remixes": 0
     },
     {
@@ -95,9 +95,9 @@
       "created": "2026-11-13T22:13:46.000Z",
       "modified": "2026-12-05T08:49:19.000Z",
       "shared": "2026-12-05T08:49:19.000Z",
-      "views": 276,
-      "loves": 51,
-      "favorites": 47,
+      "views": 279,
+      "loves": 52,
+      "favorites": 48,
       "remixes": 0
     },
     {
@@ -110,7 +110,7 @@
       "created": "2026-11-25T11:21:20.000Z",
       "modified": "2026-12-05T08:48:49.000Z",
       "shared": "2026-12-05T08:48:49.000Z",
-      "views": 52,
+      "views": 53,
       "loves": 6,
       "favorites": 5,
       "remixes": 0
@@ -125,7 +125,7 @@
       "created": "2026-11-30T09:50:40.000Z",
       "modified": "2026-12-11T09:55:57.000Z",
       "shared": "2026-12-01T09:23:52.000Z",
-      "views": 80,
+      "views": 81,
       "loves": 3,
       "favorites": 1,
       "remixes": 0
@@ -133,16 +133,16 @@
     {
       "id": 1443324871,
       "title": "今日からお前は（Scratch版）",
-      "description": "【宣伝】\nLiquid Glass in Scratch\nhttps://scratch.mit.edu/projects/1450842796\nSunnyOS\nhttps://scratch.mit.edu/projects/1448406935/\n\n今日の　豆知識　AIって思った？もともとのゲームがAIなんですよ\n\n多分クラウド変数動いてないからコメントしてみてね\n作者の励みになるので、ハートと星、フォロー、拡散をお願いします！！！\n作成期間：\nテーマ決め（Tiktok視聴）：1時間\n素材探し：30分\nリポジトリ探し：1時間\nTiktokYoutube視聴：3時間\nプログラム諸々：２時間ぐらい？\ncaen.gamesの「今日からお前は」を、Scratchで遊べるように作りました。\n画面はScratchに合わせて横長にしています。\n\n▼元のゲーム\n今日からお前は（CAEN Games／大…",
+      "description": "【宣伝】\nSunnyOS\nScratchで作られたOSです。\nhttps://scratch.mit.edu/projects/1448406935/\n\n今日の　豆知識　AIって思った？もともとのゲームがAIなんですよ\n\n多分クラウド変数動いてないからコメントしてみてね\n作者の励みになるので、ハートと星、フォロー、拡散をお願いします！！！\n作成期間：\nテーマ決め（Tiktok視聴）：1時間\n素材探し：30分\nリポジトリ探し：1時間\nTiktokYoutube視聴：3時間\nプログラム諸々：２時間ぐらい？\ncaen.gamesの「今日からお前は」を、Scratchで遊べるように作りました。\n画面はScratchに合わせて横長にしています。\n\n▼元のゲーム\n今日からお前は（CAEN Games／大森翔吾さん）\nhttps://caen.games/kyokara-omaeha\n\n▼文字の画のデー…",
       "instructions": "契約書の「氏名」の欄に、マウスでなぞって名前を書いてください。\nゆっくり書くと太い線、速く書くと細い線になります。\n\n「契約する」を押すと、千切屋が余った線をはがして、残った線で新しい名前に組み直します。\n名前は辞書で決まるんじゃなくて、書いた線の向き・長さ・曲がり方で決まります。一筆書きでも角で切られます。\n\n▼操作\n・書く：マウスでなぞる\n・戻す／やり直す：左下の矢印ボタン（Zキー／Yキーでもできます）\n・書きなおす：全部消します\n・演出の早送り：画面を長押し\n・右上のボタン：番付、日本語⇔英語、音のオンオフ\n・最初のイントロは「SKIP >>」かスペース／Enterで飛ばせます\n\n▼結果をシェア\n結果カードの「結果をシェア」を押すと、コピーできる文が出ます。\n\n▼リミックスで自分の契約を残す\n1.「中を見る」で遊んで、「結果をシェア」を開く\n2. そのままリミックスして保存する\n3.…",
       "url": "https://scratch.mit.edu/projects/1443324871/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1443324871_282x218.png?v=1797581882",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1443324871_282x218.png?v=1797935876",
       "created": "2026-11-23T07:54:36.000Z",
-      "modified": "2026-12-18T08:18:02.000Z",
+      "modified": "2026-12-22T10:37:56.000Z",
       "shared": "2026-12-01T02:58:51.000Z",
-      "views": 2205,
-      "loves": 402,
-      "favorites": 392,
+      "views": 2259,
+      "loves": 407,
+      "favorites": 398,
       "remixes": 0
     },
     {
@@ -155,7 +155,7 @@
       "created": "2026-09-27T11:32:04.000Z",
       "modified": "2026-12-11T09:54:53.000Z",
       "shared": "2026-12-01T02:52:40.000Z",
-      "views": 1480,
+      "views": 1483,
       "loves": 160,
       "favorites": 146,
       "remixes": 0
@@ -185,7 +185,7 @@
       "created": "2026-11-14T22:29:30.000Z",
       "modified": "2026-11-28T22:35:00.000Z",
       "shared": "2026-11-14T22:34:48.000Z",
-      "views": 187,
+      "views": 189,
       "loves": 25,
       "favorites": 27,
       "remixes": 0
@@ -215,9 +215,9 @@
       "created": "2026-10-21T10:26:54.000Z",
       "modified": "2026-10-21T22:42:38.000Z",
       "shared": "2026-10-21T11:06:37.000Z",
-      "views": 191,
-      "loves": 9,
-      "favorites": 8,
+      "views": 205,
+      "loves": 10,
+      "favorites": 9,
       "remixes": 0
     },
     {
@@ -245,7 +245,7 @@
       "created": "2026-10-13T10:35:30.000Z",
       "modified": "2026-11-13T06:33:46.000Z",
       "shared": "2026-10-13T11:45:31.000Z",
-      "views": 219,
+      "views": 221,
       "loves": 26,
       "favorites": 27,
       "remixes": 0
@@ -260,7 +260,7 @@
       "created": "2026-10-12T11:45:23.000Z",
       "modified": "2026-10-15T10:57:34.000Z",
       "shared": "2026-10-12T11:51:56.000Z",
-      "views": 1439,
+      "views": 1449,
       "loves": 103,
       "favorites": 98,
       "remixes": 0
@@ -275,7 +275,7 @@
       "created": "2026-10-12T00:31:28.000Z",
       "modified": "2026-10-12T02:25:30.000Z",
       "shared": "2026-10-12T02:25:30.000Z",
-      "views": 586,
+      "views": 589,
       "loves": 52,
       "favorites": 47,
       "remixes": 0
@@ -290,9 +290,9 @@
       "created": "2026-10-10T10:40:04.000Z",
       "modified": "2026-12-11T09:58:07.000Z",
       "shared": "2026-10-10T10:44:06.000Z",
-      "views": 4426,
-      "loves": 210,
-      "favorites": 202,
+      "views": 4465,
+      "loves": 212,
+      "favorites": 204,
       "remixes": 0
     },
     {
@@ -305,7 +305,7 @@
       "created": "2026-10-10T02:50:54.000Z",
       "modified": "2026-10-10T03:29:40.000Z",
       "shared": "2026-10-10T03:29:40.000Z",
-      "views": 301,
+      "views": 304,
       "loves": 17,
       "favorites": 18,
       "remixes": 0
@@ -320,7 +320,7 @@
       "created": "2026-10-06T11:44:34.000Z",
       "modified": "2026-11-11T11:27:14.000Z",
       "shared": "2026-10-06T11:49:46.000Z",
-      "views": 1042,
+      "views": 1043,
       "loves": 92,
       "favorites": 90,
       "remixes": 0
@@ -350,7 +350,7 @@
       "created": "2026-10-03T06:27:07.000Z",
       "modified": "2026-12-15T09:32:12.000Z",
       "shared": "2026-10-03T06:29:18.000Z",
-      "views": 301,
+      "views": 303,
       "loves": 20,
       "favorites": 19,
       "remixes": 0
@@ -365,7 +365,7 @@
       "created": "2026-08-17T11:58:46.000Z",
       "modified": "2026-12-11T09:55:23.000Z",
       "shared": "2026-08-20T22:40:06.000Z",
-      "views": 1115,
+      "views": 1117,
       "loves": 65,
       "favorites": 57,
       "remixes": 0
