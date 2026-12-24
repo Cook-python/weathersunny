@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T01:23:13Z",
+  "generatedAt": "2026-12-24T01:27:41Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
     "bio": "【代表作】\n・文字ブレード\n・今日からお前は（Scratch版）\n・Minecraft 3D\n3D、OS、100%penなど、仕組みで遊べる作品を作っています。初めての人はこの3つからどうぞ！\n好きなアニメ　ヤニねこ\n好きな曲　なんもねえ\n好きなサイト　https://weather-sunny.netlify.app\n@weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:24 閲覧:1.5w 好き:1.4k 星:1.3k\n状態:オフライン\n天気:東京 晴れ昼過ぎからくもり所により\n注意:雷注意報・強風注意報\n気温:4.3℃ 降水:0%\n地震:12/22 21:01 茨城県南部 震度1 M3.3\n直近のフォロワー:@onigiri_men\n更新:12/23 08:34\npythonによって自動更新されています",
+    "status": "最近めっちゃ浮上してまぁす\n作品:24 閲覧:1.5w 好き:1.4k 星:1.3k\n状態:オフライン\n天気:東京 晴れ時々くもり明け方まで雨\n注意:雷注意報・強風注意報\n気温:5.9℃ 降水:20%\n地震:07:10 神奈川県東部 震度1 M3.5\n本日の有感地震:3回\nフォロワー:329\n更新:12/24 07:15\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
@@ -14,9 +14,9 @@
   },
   "totals": {
     "count": 24,
-    "views": 15239,
-    "loves": 1392,
-    "favorites": 1324,
+    "views": 15399,
+    "loves": 1398,
+    "favorites": 1330,
     "remixes": 0
   }
 }
