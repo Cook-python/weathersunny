@@ -1,15 +1,30 @@
 {
-  "generatedAt": "2026-12-24T01:27:41Z",
+  "generatedAt": "2026-12-26T01:10:09Z",
   "source": "api.scratch.mit.edu",
   "username": "weather_sunny",
   "totals": {
-    "count": 24,
-    "views": 15399,
-    "loves": 1398,
-    "favorites": 1330,
+    "count": 25,
+    "views": 15649,
+    "loves": 1403,
+    "favorites": 1334,
     "remixes": 0
   },
   "projects": [
+    {
+      "id": 1454249632,
+      "title": "盛りすぎパフェ",
+      "description": "",
+      "instructions": "",
+      "url": "https://scratch.mit.edu/projects/1454249632/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1454249632_282x218.png?v=1798199681",
+      "created": "2026-12-25T11:53:13.000Z",
+      "modified": "2026-12-25T11:54:41.000Z",
+      "shared": "2026-12-25T11:54:41.000Z",
+      "views": 3,
+      "loves": 0,
+      "favorites": 0,
+      "remixes": 0
+    },
     {
       "id": 1451591814,
       "title": "You're Under Arrest スクリプト演奏",
@@ -20,7 +35,7 @@
       "created": "2026-12-15T11:53:15.000Z",
       "modified": "2026-12-15T11:53:57.000Z",
       "shared": "2026-12-15T11:53:42.000Z",
-      "views": 51,
+      "views": 54,
       "loves": 0,
       "favorites": 0,
       "remixes": 0
@@ -35,7 +50,7 @@
       "created": "2026-12-14T12:41:32.000Z",
       "modified": "2026-12-17T11:46:09.000Z",
       "shared": "2026-12-14T12:47:34.000Z",
-      "views": 74,
+      "views": 77,
       "loves": 3,
       "favorites": 4,
       "remixes": 0
@@ -50,7 +65,7 @@
       "created": "2026-12-13T04:24:46.000Z",
       "modified": "2026-12-13T08:38:34.000Z",
       "shared": "2026-12-13T06:57:03.000Z",
-      "views": 143,
+      "views": 147,
       "loves": 18,
       "favorites": 16,
       "remixes": 0
@@ -65,7 +80,7 @@
       "created": "2026-12-08T07:51:12.000Z",
       "modified": "2026-12-11T09:57:29.000Z",
       "shared": "2026-12-08T07:53:16.000Z",
-      "views": 106,
+      "views": 113,
       "loves": 19,
       "favorites": 15,
       "remixes": 0
@@ -80,7 +95,7 @@
       "created": "2026-12-06T09:57:35.000Z",
       "modified": "2026-12-16T08:21:53.000Z",
       "shared": "2026-12-06T09:57:42.000Z",
-      "views": 156,
+      "views": 164,
       "loves": 16,
       "favorites": 17,
       "remixes": 0
@@ -95,7 +110,7 @@
       "created": "2026-11-13T22:13:46.000Z",
       "modified": "2026-12-05T08:49:19.000Z",
       "shared": "2026-12-05T08:49:19.000Z",
-      "views": 281,
+      "views": 284,
       "loves": 52,
       "favorites": 48,
       "remixes": 0
@@ -140,9 +155,9 @@
       "created": "2026-11-23T07:54:36.000Z",
       "modified": "2026-12-22T10:37:56.000Z",
       "shared": "2026-12-01T02:58:51.000Z",
-      "views": 2315,
-      "loves": 410,
-      "favorites": 401,
+      "views": 2407,
+      "loves": 414,
+      "favorites": 405,
       "remixes": 0
     },
     {
@@ -155,7 +170,7 @@
       "created": "2026-09-27T11:32:04.000Z",
       "modified": "2026-12-11T09:54:53.000Z",
       "shared": "2026-12-01T02:52:40.000Z",
-      "views": 1489,
+      "views": 1497,
       "loves": 160,
       "favorites": 146,
       "remixes": 0
@@ -170,8 +185,8 @@
       "created": "2026-11-19T06:21:30.000Z",
       "modified": "2026-12-11T09:57:59.000Z",
       "shared": "2026-11-19T07:02:16.000Z",
-      "views": 199,
-      "loves": 28,
+      "views": 206,
+      "loves": 29,
       "favorites": 31,
       "remixes": 0
     },
@@ -185,7 +200,7 @@
       "created": "2026-11-14T22:29:30.000Z",
       "modified": "2026-11-28T22:35:00.000Z",
       "shared": "2026-11-14T22:34:48.000Z",
-      "views": 190,
+      "views": 191,
       "loves": 25,
       "favorites": 27,
       "remixes": 0
@@ -215,7 +230,7 @@
       "created": "2026-10-21T10:26:54.000Z",
       "modified": "2026-10-21T22:42:38.000Z",
       "shared": "2026-10-21T11:06:37.000Z",
-      "views": 206,
+      "views": 209,
       "loves": 10,
       "favorites": 9,
       "remixes": 0
@@ -230,7 +245,7 @@
       "created": "2026-10-21T07:24:01.000Z",
       "modified": "2026-10-21T22:51:53.000Z",
       "shared": "2026-10-21T07:24:42.000Z",
-      "views": 198,
+      "views": 200,
       "loves": 22,
       "favorites": 14,
       "remixes": 0
@@ -245,7 +260,7 @@
       "created": "2026-10-13T10:35:30.000Z",
       "modified": "2026-11-13T06:33:46.000Z",
       "shared": "2026-10-13T11:45:31.000Z",
-      "views": 223,
+      "views": 225,
       "loves": 26,
       "favorites": 27,
       "remixes": 0
@@ -260,7 +275,7 @@
       "created": "2026-10-12T11:45:23.000Z",
       "modified": "2026-10-15T10:57:34.000Z",
       "shared": "2026-10-12T11:51:56.000Z",
-      "views": 1460,
+      "views": 1487,
       "loves": 103,
       "favorites": 98,
       "remixes": 0
@@ -275,7 +290,7 @@
       "created": "2026-10-12T00:31:28.000Z",
       "modified": "2026-10-12T02:25:30.000Z",
       "shared": "2026-10-12T02:25:30.000Z",
-      "views": 592,
+      "views": 594,
       "loves": 52,
       "favorites": 47,
       "remixes": 0
@@ -290,7 +305,7 @@
       "created": "2026-10-10T10:40:04.000Z",
       "modified": "2026-12-11T09:58:07.000Z",
       "shared": "2026-10-10T10:44:06.000Z",
-      "views": 4509,
+      "views": 4564,
       "loves": 214,
       "favorites": 206,
       "remixes": 0
@@ -305,7 +320,7 @@
       "created": "2026-10-10T02:50:54.000Z",
       "modified": "2026-10-10T03:29:40.000Z",
       "shared": "2026-10-10T03:29:40.000Z",
-      "views": 306,
+      "views": 312,
       "loves": 17,
       "favorites": 18,
       "remixes": 0
@@ -320,7 +335,7 @@
       "created": "2026-10-06T11:44:34.000Z",
       "modified": "2026-11-11T11:27:14.000Z",
       "shared": "2026-10-06T11:49:46.000Z",
-      "views": 1047,
+      "views": 1055,
       "loves": 92,
       "favorites": 90,
       "remixes": 0
@@ -335,7 +350,7 @@
       "created": "2026-10-03T22:26:58.000Z",
       "modified": "2026-10-03T22:49:59.000Z",
       "shared": "2026-10-03T22:49:41.000Z",
-      "views": 226,
+      "views": 229,
       "loves": 28,
       "favorites": 25,
       "remixes": 0
@@ -350,7 +365,7 @@
       "created": "2026-10-03T06:27:07.000Z",
       "modified": "2026-12-15T09:32:12.000Z",
       "shared": "2026-10-03T06:29:18.000Z",
-      "views": 305,
+      "views": 308,
       "loves": 20,
       "favorites": 19,
       "remixes": 0
