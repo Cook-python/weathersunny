@@ -1,15 +1,30 @@
 {
-  "generatedAt": "2026-12-30T01:52:03Z",
+  "generatedAt": "2026-12-31T01:42:28Z",
   "source": "api.scratch.mit.edu",
   "username": "weather_sunny",
   "totals": {
-    "count": 25,
-    "views": 16320,
-    "loves": 1469,
-    "favorites": 1397,
+    "count": 26,
+    "views": 16409,
+    "loves": 1476,
+    "favorites": 1403,
     "remixes": 0
   },
   "projects": [
+    {
+      "id": 1455009640,
+      "title": "台形補正",
+      "description": "import sys\nfrom PIL import Image\n \n元 = sys.argv[1]\n幅 = int(sys.argv[2]) if len(sys.argv) > 2 else 160\n高さ = int(sys.argv[3]) if len(sys.argv) > 3 else 120\n \nimg = Image.open(元).convert(\"RGBA\").resize((幅, 高さ), Image.LANCZOS)\nwith open(\"画素.txt\", \"w\") as f:\n    f.write(\"\\n\".join(str(r * 65536 + g * 256 + b if a > 127 else -1) for r, g, b, a in img.getdata()))\nprint(\"画素.txt\", 幅, \"x\", 高さ)",
+      "instructions": "https://scratch.mit.edu/discuss/post/9585002/\nこのポストのために作ったプロジェクトです。\n\n台形補正ができる素材です。\n4つの黄色い丸をドラッグして看板の四隅に合わせ、スペースキーを押すと\n「元画像 → 補正結果 → 歪めて描く」の順番に切り替わります。\n\n【自分の作品で使う方法】\n「台形補正」スプライトをバックパックに入れて使ってください。\n\n・補正して描く (左上x)(左上y)(右上x)(右上y)(右下x)(右下y)(左下x)(左下y)\n8つの数値をステージ座標で入力すると、その4つの角の内側の領域が画面いっぱいの長方形として再描画されます。\n\n・歪めて描く\n同じ8つの数値を使って逆の処理を行います。プロジェクターの台形補正機能のように、ステージ上の任意の四角形の中に画像をはめ込みます。\n\n【自分の画像を使う方法】\nScratchではコスチ…",
+      "url": "https://scratch.mit.edu/projects/1455009640/",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1455009640_282x218.png?v=1798615758",
+      "created": "2026-12-30T07:17:32.000Z",
+      "modified": "2026-12-30T07:29:18.000Z",
+      "shared": "2026-12-30T07:27:16.000Z",
+      "views": 1,
+      "loves": 0,
+      "favorites": 0,
+      "remixes": 0
+    },
     {
       "id": 1454249632,
       "title": "盛りすぎパフェ",
@@ -20,9 +35,9 @@
       "created": "2026-12-25T11:53:13.000Z",
       "modified": "2026-12-26T08:16:27.000Z",
       "shared": "2026-12-25T11:54:41.000Z",
-      "views": 51,
-      "loves": 6,
-      "favorites": 4,
+      "views": 54,
+      "loves": 7,
+      "favorites": 5,
       "remixes": 0
     },
     {
@@ -65,7 +80,7 @@
       "created": "2026-12-13T04:24:46.000Z",
       "modified": "2026-12-13T08:38:34.000Z",
       "shared": "2026-12-13T06:57:03.000Z",
-      "views": 162,
+      "views": 164,
       "loves": 21,
       "favorites": 19,
       "remixes": 0
@@ -80,7 +95,7 @@
       "created": "2026-12-08T07:51:12.000Z",
       "modified": "2026-12-11T09:57:29.000Z",
       "shared": "2026-12-08T07:53:16.000Z",
-      "views": 128,
+      "views": 132,
       "loves": 20,
       "favorites": 16,
       "remixes": 0
@@ -95,8 +110,8 @@
       "created": "2026-12-06T09:57:35.000Z",
       "modified": "2026-12-26T22:51:00.000Z",
       "shared": "2026-12-06T09:57:42.000Z",
-      "views": 208,
-      "loves": 21,
+      "views": 213,
+      "loves": 22,
       "favorites": 22,
       "remixes": 0
     },
@@ -110,7 +125,7 @@
       "created": "2026-11-13T22:13:46.000Z",
       "modified": "2026-12-05T08:49:19.000Z",
       "shared": "2026-12-05T08:49:19.000Z",
-      "views": 302,
+      "views": 304,
       "loves": 55,
       "favorites": 49,
       "remixes": 0
@@ -155,9 +170,9 @@
       "created": "2026-11-23T07:54:36.000Z",
       "modified": "2026-12-22T10:37:56.000Z",
       "shared": "2026-12-01T02:58:51.000Z",
-      "views": 2592,
-      "loves": 442,
-      "favorites": 432,
+      "views": 2625,
+      "loves": 446,
+      "favorites": 436,
       "remixes": 0
     },
     {
@@ -170,7 +185,7 @@
       "created": "2026-09-27T11:32:04.000Z",
       "modified": "2026-12-26T22:51:34.000Z",
       "shared": "2026-12-01T02:52:40.000Z",
-      "views": 1516,
+      "views": 1519,
       "loves": 161,
       "favorites": 147,
       "remixes": 0
@@ -186,8 +201,8 @@
       "modified": "2026-12-11T09:57:59.000Z",
       "shared": "2026-11-19T07:02:16.000Z",
       "views": 214,
-      "loves": 29,
-      "favorites": 31,
+      "loves": 30,
+      "favorites": 32,
       "remixes": 0
     },
     {
@@ -215,7 +230,7 @@
       "created": "2026-10-25T04:31:43.000Z",
       "modified": "2026-12-11T09:57:38.000Z",
       "shared": "2026-10-25T04:33:58.000Z",
-      "views": 75,
+      "views": 76,
       "loves": 9,
       "favorites": 9,
       "remixes": 0
@@ -230,7 +245,7 @@
       "created": "2026-10-21T10:26:54.000Z",
       "modified": "2026-10-21T22:42:38.000Z",
       "shared": "2026-10-21T11:06:37.000Z",
-      "views": 216,
+      "views": 217,
       "loves": 10,
       "favorites": 10,
       "remixes": 0
@@ -245,7 +260,7 @@
       "created": "2026-10-21T07:24:01.000Z",
       "modified": "2026-10-21T22:51:53.000Z",
       "shared": "2026-10-21T07:24:42.000Z",
-      "views": 206,
+      "views": 207,
       "loves": 22,
       "favorites": 14,
       "remixes": 0
@@ -275,7 +290,7 @@
       "created": "2026-10-12T11:45:23.000Z",
       "modified": "2026-12-26T22:50:07.000Z",
       "shared": "2026-10-12T11:51:56.000Z",
-      "views": 1562,
+      "views": 1580,
       "loves": 106,
       "favorites": 101,
       "remixes": 0
@@ -290,7 +305,7 @@
       "created": "2026-10-12T00:31:28.000Z",
       "modified": "2026-10-12T02:25:30.000Z",
       "shared": "2026-10-12T02:25:30.000Z",
-      "views": 611,
+      "views": 612,
       "loves": 53,
       "favorites": 49,
       "remixes": 0
@@ -305,7 +320,7 @@
       "created": "2026-10-10T10:40:04.000Z",
       "modified": "2026-12-26T22:51:11.000Z",
       "shared": "2026-10-10T10:44:06.000Z",
-      "views": 4674,
+      "views": 4684,
       "loves": 220,
       "favorites": 212,
       "remixes": 0
@@ -320,7 +335,7 @@
       "created": "2026-10-10T02:50:54.000Z",
       "modified": "2026-10-10T03:29:40.000Z",
       "shared": "2026-10-10T03:29:40.000Z",
-      "views": 319,
+      "views": 320,
       "loves": 17,
       "favorites": 18,
       "remixes": 0
@@ -335,7 +350,7 @@
       "created": "2026-10-06T11:44:34.000Z",
       "modified": "2026-12-26T22:51:22.000Z",
       "shared": "2026-10-06T11:49:46.000Z",
-      "views": 1097,
+      "views": 1100,
       "loves": 94,
       "favorites": 92,
       "remixes": 0
@@ -346,9 +361,9 @@
       "description": "",
       "instructions": "左下のところに文字を書くだけ",
       "url": "https://scratch.mit.edu/projects/1387828351/",
-      "image": "https://cdn2.scratch.mit.edu/get_image/project/1387828351_282x218.png?v=1791067799",
+      "image": "https://cdn2.scratch.mit.edu/get_image/project/1387828351_282x218.png?v=1798598205",
       "created": "2026-10-03T22:26:58.000Z",
-      "modified": "2026-10-03T22:49:59.000Z",
+      "modified": "2026-12-30T02:36:45.000Z",
       "shared": "2026-10-03T22:49:41.000Z",
       "views": 239,
       "loves": 30,
