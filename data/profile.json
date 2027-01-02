@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T01:54:21Z",
+  "generatedAt": "2027-01-02T01:58:34Z",
   "source": "api.scratch.mit.edu",
   "profile": {
     "id": 167246871,
     "username": "weather_sunny",
     "avatar": "https://cdn2.scratch.mit.edu/get_image/user/167246871_90x90.png?v=",
     "bio": "すべての作品をSunnyOSに統合します\n【代表作】\n・文字ブレード\n・今日からお前は（Scratch版）\n・Minecraft 3D\n3D、OS、100%penなど、仕組みで遊べる作品を作っています。初めての人はこの3つからどうぞ！\n\n好きなアニメ　ヤニねこ\n好きな曲　なんもねえ\n好きなサイト　https://weather-sunny.netlify.app\n@weather_cloudy",
-    "status": "最近めっちゃ浮上してまぁす\n作品:27 閲覧:1.7w 好き:1.5k 星:1.4k\n状態:オフライン\n天気:東京 晴れ昼過ぎから夕方くもり所に\n注意:雷注意報・強風注意報\n気温:4.8℃ 降水:10%\n地震:07:19 熊本県天草・芦北地方 震度2 M2.9\n日出:06:51 日入:16:38\n更新:01/01 07:38\npythonによって自動更新されています",
+    "status": "最近めっちゃ浮上してまぁす\n作品:27 閲覧:1.7w 好き:1.5k 星:1.4k\n状態:オフライン\n天気:東京 晴れ\n注意:雷注意報・強風注意報\n気温:3.8℃ 降水:0%\n地震:09:13 熊本県熊本地方 震度1 M2.7\n直近のフォロワー:@karby_kafe\n日出:06:51 日入:16:39\n更新:01/02 09:31\npythonによって自動更新されています",
     "country": "Japan",
     "joined": "2026-01-30T12:17:37.000Z",
     "scratchteam": false,
@@ -14,9 +14,9 @@
   },
   "totals": {
     "count": 27,
-    "views": 16692,
-    "loves": 1503,
-    "favorites": 1428,
+    "views": 16854,
+    "loves": 1521,
+    "favorites": 1445,
     "remixes": 0
   }
 }
